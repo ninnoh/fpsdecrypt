@@ -1,0 +1,21 @@
+[package]
+name = "fpsdecrypt"
+version = "0.1.0"
+edition = "2021"
+description = "Fast, zero-dependency HLS SAMPLE-AES (Apple FairPlay) decryptor for MPEG-TS and elementary streams"
+license = "MIT"
+repository = "https://github.com/ninnoh/fpsdecrypt"
+readme = "README.md"
+keywords = ["hls", "sample-aes", "mpeg-ts", "aes", "media"]
+categories = ["command-line-utilities", "multimedia"]
+
+[dependencies]
+aes = "0.8"
+memchr = "2"
+pico-args = "0.5"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true

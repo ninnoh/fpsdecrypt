@@ -1,0 +1,8 @@
+/target
+SPEC.md
+*.ts
+*.ec3
+*.ac3
+*.aac
+*.mp4
+*.tmp
